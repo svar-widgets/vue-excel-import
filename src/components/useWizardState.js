@@ -63,7 +63,7 @@ export class WizardContext {
         state.sheetMappings[sheet.name] = this.createEmptyMappings();
       }
 
-      if (config.autoDetection) {
+      if (this._config.autoDetection) {
         const sheet = config.data.sheets[0];
         if (sheet) {
           state.autoDetections = autoDetectMappings(
